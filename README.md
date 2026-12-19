@@ -51,3 +51,21 @@ Ecommerce-Intelligence-Dashboard/
 ├── src/
 │   └── build_database.py                    # Python script to load CSVs into SQLite
 └── README.md
+
+
+
+## How to Run Locally
+1. Clone this repository:
+   ```bash
+  git clone https://github.com/Murali-Dheekonda/Ecommerce-Intelligence-Dashboard.git
+   ```
+2. Download the **Olist Brazilian E-Commerce dataset** from Kaggle and place the CSV files in `data/raw/`.
+3. Run the notebooks in order (`01` → `02` → `03`) to generate cleaned datasets.
+4. Run `python src/build_database.py` to build the SQLite database.
+5. Open `dashboards/Ecommerce_Analytics_Dashboard.pbix` in Power BI Desktop to explore interactively.
+
+---
+
+## Author
+**Murali Dheekonda**
+- Data Analyst | Python • SQL • Power BI

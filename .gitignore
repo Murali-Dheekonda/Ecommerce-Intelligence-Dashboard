@@ -1,0 +1,14 @@
+# Virtual environment
+.venv/
+__pycache__/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Large raw/processed data, database, and zip files
+data/raw/*.csv
+data/processed/*.csv
+sql/*.db
+*.zip
